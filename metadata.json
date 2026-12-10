@@ -1,0 +1,6 @@
+{
+  "name": "AABHA by Gayathri",
+  "description": "AABHA by Gayathri — A luxury fine jewellery boutique based in Qatar, celebrating timeless elegance, gold and diamond craftsmanship, and bespoke bridal heirlooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
